@@ -89,10 +89,10 @@
 
         quick_functions {
             bindings = <
-&trans      &trans            &kp C_MUTE        &kp C_VOLUME_DOWN  &kp C_VOLUME_UP    &trans    &bt BT_PRV  &kp PAGE_DOWN  &kp PAGE_UP  &bt BT_NXT  &trans  &trans
-&kp K_REDO  &mt LSHFT K_UNDO  &mt LGUI K_CUT    &mt LALT K_COPY    &mt LCTRL K_PASTE  &trans    &kp LEFT    &kp DOWN       &kp UP       &kp RIGHT   &trans  &trans
-&trans      &trans            &kp C_PLAY_PAUSE  &kp C_PREVIOUS     &kp C_NEXT         &trans    &trans      &kp END        &kp HOME     &trans      &trans  &bt BT_CLR
-                                                &trans             &trans             &trans    &trans      &trans         &trans
+&trans         &trans             &kp C_MUTE        &kp C_VOLUME_DOWN  &kp C_VOLUME_UP          &trans    &bt BT_PRV  &kp PAGE_DOWN  &kp PAGE_UP  &bt BT_NXT  &trans  &trans
+&kp LC(LS(Z))  &mt (LSHFT) LC(Z)  &mt (LGUI) LC(X)  &mt (LALT) LC(C)   &mt (LCTRL) LC(K_PASTE)  &trans    &kp LEFT    &kp DOWN       &kp UP       &kp RIGHT   &trans  &trans
+&trans         &trans             &kp C_PLAY_PAUSE  &kp C_PREVIOUS     &kp C_NEXT               &trans    &trans      &kp END        &kp HOME     &trans      &trans  &bt BT_CLR
+                                                    &trans             &trans                   &trans    &trans      &trans         &trans
             >;
         };
 
