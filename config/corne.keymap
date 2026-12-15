@@ -34,7 +34,7 @@
 };
 
 / {
-    beh {
+    behaviors {
         hml: home_row_mod_left {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -58,7 +58,8 @@
             hold-trigger-key-positions = <KEYS_L THUMBS>;
             hold-trigger-on-release;
         };
-    }
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
